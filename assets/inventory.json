@@ -1,0 +1,1590 @@
+{
+  "palettes": [
+    [
+      "^{",
+      "}"
+    ],
+    [
+      "_{",
+      "}"
+    ],
+    [
+      "\\sqrt{",
+      "}"
+    ],
+    [
+      "\\frac{",
+      "}{}"
+    ],
+    [
+      "\\sum_{",
+      "}^{}"
+    ],
+    [
+      "\\prod_{",
+      "}^{}"
+    ],
+    [
+      "\\int_{",
+      "}^{}"
+    ],
+    [
+      "\\sqrt[]{",
+      "}"
+    ],
+    [
+      "\\oint_{",
+      "}^{}"
+    ],
+    [
+      "\\frac{d ",
+      "}{dx}"
+    ],
+    [
+      "\\frac{\\partial ",
+      "}{\\partial x}"
+    ],
+    [
+      "\\implies ",
+      ""
+    ],
+    [
+      "\\iff ",
+      ""
+    ],
+    [
+      "\\times ",
+      ""
+    ],
+    [
+      "\\# ",
+      ""
+    ],
+    [
+      "\\wedge ",
+      ""
+    ],
+    [
+      "\\vee ",
+      ""
+    ],
+    [
+      "\\in ",
+      ""
+    ],
+    [
+      "\\to ",
+      ""
+    ],
+    [
+      "|",
+      ""
+    ],
+    [
+      "\\lim_{x \\to 0} ",
+      ""
+    ],
+    [
+      "\\infty ",
+      ""
+    ],
+    [
+      "\\pm ",
+      ""
+    ],
+    [
+      "\\mp ",
+      ""
+    ],
+    [
+      "\\emptyset ",
+      ""
+    ],
+    [
+      "\\forall ",
+      ""
+    ],
+    [
+      "\\exists ",
+      ""
+    ],
+    [
+      "\\neq ",
+      ""
+    ],
+    [
+      "\\Delta ",
+      ""
+    ],
+    [
+      "\\notin ",
+      ""
+    ],
+    [
+      "\\smallsetminus ",
+      ""
+    ],
+    [
+      "\\nmid ",
+      ""
+    ],
+    [
+      "\\{ ",
+      " \\}"
+    ],
+    [
+      "\\neg ",
+      ""
+    ],
+    [
+      "\\approx ",
+      ""
+    ],
+    [
+      "\\lt ",
+      ""
+    ],
+    [
+      "\\gt ",
+      ""
+    ],
+    [
+      "\\le ",
+      ""
+    ],
+    [
+      "\\ge ",
+      ""
+    ],
+    [
+      "\\leqslant ",
+      ""
+    ],
+    [
+      "\\geqslant ",
+      ""
+    ],
+    [
+      "\\ll ",
+      ""
+    ],
+    [
+      "\\gg ",
+      ""
+    ],
+    [
+      "\\prec ",
+      ""
+    ],
+    [
+      "\\succ ",
+      ""
+    ],
+    [
+      "\\lesssim ",
+      ""
+    ],
+    [
+      "\\gtrsim ",
+      ""
+    ],
+    [
+      "\\nless ",
+      ""
+    ],
+    [
+      "\\ngtr ",
+      ""
+    ],
+    [
+      "\\nleq ",
+      ""
+    ],
+    [
+      "\\ngeq ",
+      ""
+    ],
+    [
+      "\\nleqslant ",
+      ""
+    ],
+    [
+      "\\ngeqslant ",
+      ""
+    ],
+    [
+      "\\nprec ",
+      ""
+    ],
+    [
+      "\\nsucc ",
+      ""
+    ],
+    [
+      "\\equiv ",
+      ""
+    ],
+    [
+      "\\sim ",
+      ""
+    ],
+    [
+      "\\asymp ",
+      ""
+    ],
+    [
+      "\\simeq ",
+      ""
+    ],
+    [
+      "\\cong ",
+      ""
+    ],
+    [
+      "\\nabla ",
+      ""
+    ],
+    [
+      "\\div ",
+      ""
+    ],
+    [
+      "\\vdash ",
+      ""
+    ],
+    [
+      "\\models ",
+      ""
+    ],
+    [
+      "\\propto ",
+      ""
+    ],
+    [
+      "\\Re ",
+      ""
+    ],
+    [
+      "\\Im ",
+      ""
+    ],
+    [
+      "\\star ",
+      ""
+    ],
+    [
+      "\\ast ",
+      ""
+    ],
+    [
+      "\\circ ",
+      ""
+    ],
+    [
+      "\\bullet ",
+      ""
+    ],
+    [
+      "\\imath ",
+      ""
+    ],
+    [
+      "\\jmath ",
+      ""
+    ],
+    [
+      "\\oplus ",
+      ""
+    ],
+    [
+      "\\ominus ",
+      ""
+    ],
+    [
+      "\\otimes ",
+      ""
+    ],
+    [
+      "\\oslash ",
+      ""
+    ],
+    [
+      "\\cdot ",
+      ""
+    ],
+    [
+      "\\hbar ",
+      ""
+    ],
+    [
+      "\\cdots ",
+      ""
+    ],
+    [
+      "\\vdots ",
+      ""
+    ],
+    [
+      "\\ddots ",
+      ""
+    ],
+    [
+      "\\angle ",
+      ""
+    ],
+    [
+      "\\bot ",
+      ""
+    ],
+    [
+      "\\bowtie ",
+      ""
+    ],
+    [
+      "\\parallel ",
+      ""
+    ],
+    [
+      "\\not\\equiv ",
+      ""
+    ],
+    [
+      "\\nsim ",
+      ""
+    ],
+    [
+      "\\ncong ",
+      ""
+    ],
+    [
+      "\\nexists ",
+      ""
+    ],
+    [
+      "\\measuredangle ",
+      ""
+    ],
+    [
+      "\\alpha",
+      ""
+    ],
+    [
+      "\\beta",
+      ""
+    ],
+    [
+      "\\gamma",
+      ""
+    ],
+    [
+      "\\delta",
+      ""
+    ],
+    [
+      "\\epsilon",
+      ""
+    ],
+    [
+      "\\varepsilon",
+      ""
+    ],
+    [
+      "\\zeta",
+      ""
+    ],
+    [
+      "\\eta",
+      ""
+    ],
+    [
+      "\\theta",
+      ""
+    ],
+    [
+      "\\vartheta",
+      ""
+    ],
+    [
+      "\\iota",
+      ""
+    ],
+    [
+      "\\kappa",
+      ""
+    ],
+    [
+      "\\lambda",
+      ""
+    ],
+    [
+      "\\mu",
+      ""
+    ],
+    [
+      "\\nu",
+      ""
+    ],
+    [
+      "\\xi",
+      ""
+    ],
+    [
+      "o",
+      ""
+    ],
+    [
+      "\\pi",
+      ""
+    ],
+    [
+      "\\varpi",
+      ""
+    ],
+    [
+      "\\rho",
+      ""
+    ],
+    [
+      "\\varrho",
+      ""
+    ],
+    [
+      "\\sigma",
+      ""
+    ],
+    [
+      "\\varsigma",
+      ""
+    ],
+    [
+      "\\tau",
+      ""
+    ],
+    [
+      "\\upsilon",
+      ""
+    ],
+    [
+      "\\phi",
+      ""
+    ],
+    [
+      "\\varphi",
+      ""
+    ],
+    [
+      "\\chi",
+      ""
+    ],
+    [
+      "\\psi",
+      ""
+    ],
+    [
+      "\\omega",
+      ""
+    ],
+    [
+      "\\Gamma",
+      ""
+    ],
+    [
+      "\\Delta",
+      ""
+    ],
+    [
+      "\\Theta",
+      ""
+    ],
+    [
+      "\\Lambda",
+      ""
+    ],
+    [
+      "\\Xi",
+      ""
+    ],
+    [
+      "\\Pi",
+      ""
+    ],
+    [
+      "\\Sigma",
+      ""
+    ],
+    [
+      "\\Upsilon",
+      ""
+    ],
+    [
+      "\\Phi",
+      ""
+    ],
+    [
+      "\\Psi",
+      ""
+    ],
+    [
+      "\\Omega",
+      ""
+    ],
+    [
+      "\\bigcup_{",
+      "}^{}"
+    ],
+    [
+      "\\bigcap_{",
+      "}^{}"
+    ],
+    [
+      "\\bigvee_{",
+      "}^{}"
+    ],
+    [
+      "\\bigwedge_{",
+      "}^{}"
+    ],
+    [
+      "\\bigoplus_{",
+      "}^{}"
+    ],
+    [
+      "\\bigotimes_{",
+      "}^{}"
+    ],
+    [
+      "\\coprod_{",
+      "}^{}"
+    ],
+    [
+      "\\bigsqcup_{",
+      "}^{}"
+    ],
+    [
+      "\\subset ",
+      ""
+    ],
+    [
+      "\\cup ",
+      ""
+    ],
+    [
+      "\\cap ",
+      ""
+    ],
+    [
+      "\\subseteq ",
+      ""
+    ],
+    [
+      "\\subsetneq ",
+      ""
+    ],
+    [
+      "\\nsubseteq ",
+      ""
+    ],
+    [
+      "\\bigtriangleup ",
+      ""
+    ],
+    [
+      "\\bigtriangledown ",
+      ""
+    ],
+    [
+      "\\bigcirc ",
+      ""
+    ],
+    [
+      "\\triangleleft ",
+      ""
+    ],
+    [
+      "\\triangleright ",
+      ""
+    ],
+    [
+      "\\square ",
+      ""
+    ],
+    [
+      "\\gets ",
+      ""
+    ],
+    [
+      "\\to ",
+      ""
+    ],
+    [
+      "\\longleftarrow ",
+      ""
+    ],
+    [
+      "\\longrightarrow ",
+      ""
+    ],
+    [
+      "\\leftrightarrow ",
+      ""
+    ],
+    [
+      "\\leftharpoonup ",
+      ""
+    ],
+    [
+      "\\rightharpoonup ",
+      ""
+    ],
+    [
+      "\\mapsto ",
+      ""
+    ],
+    [
+      "\\longmapsto ",
+      ""
+    ],
+    [
+      "\\longleftrightarrow ",
+      ""
+    ],
+    [
+      "\\leftharpoondown ",
+      ""
+    ],
+    [
+      "\\rightharpoondown ",
+      ""
+    ],
+    [
+      "\\leftrightharpoons",
+      ""
+    ],
+    [
+      "\\rightleftharpoons ",
+      ""
+    ],
+    [
+      "\\updownarrow ",
+      ""
+    ],
+    [
+      "\\uparrow ",
+      ""
+    ],
+    [
+      "\\downarrow ",
+      ""
+    ],
+    [
+      "\\swarrow ",
+      ""
+    ],
+    [
+      "\\searrow ",
+      ""
+    ],
+    [
+      "\\upuparrows ",
+      ""
+    ],
+    [
+      "\\curvearrowleft ",
+      ""
+    ],
+    [
+      "\\curvearrowright ",
+      ""
+    ],
+    [
+      "\\nwarrow ",
+      ""
+    ],
+    [
+      "\\nearrow ",
+      ""
+    ],
+    [
+      "\\rightrightarrows ",
+      ""
+    ],
+    [
+      "\\circlearrowright ",
+      ""
+    ],
+    [
+      "\\rightarrowtail ",
+      ""
+    ],
+    [
+      "\\rightsquigarrow ",
+      ""
+    ],
+    [
+      "\\looparrowright ",
+      ""
+    ],
+    [
+      "\\nrightarrow ",
+      ""
+    ],
+    [
+      "\\Leftarrow ",
+      ""
+    ],
+    [
+      "\\Rightarrow ",
+      ""
+    ],
+    [
+      "\\Leftrightarrow ",
+      ""
+    ],
+    [
+      "\\Longleftarrow ",
+      ""
+    ],
+    [
+      "\\Longrightarrow ",
+      ""
+    ],
+    [
+      "\\Longleftrightarrow ",
+      ""
+    ],
+    [
+      "\\Uparrow ",
+      ""
+    ],
+    [
+      "\\Downarrow ",
+      ""
+    ],
+    [
+      "\\Updownarrow ",
+      ""
+    ],
+    [
+      "\\nLeftarrow ",
+      ""
+    ],
+    [
+      "\\nRightarrow ",
+      ""
+    ],
+    [
+      "\\nLeftrightarrow ",
+      ""
+    ],
+    [
+      "\\overrightarrow{",
+      "}"
+    ],
+    [
+      "\\underrightarrow{",
+      "}"
+    ],
+    [
+      "\\widehat{",
+      "}"
+    ],
+    [
+      "\\widetilde{",
+      "}"
+    ],
+    [
+      "\\overline{",
+      "}"
+    ],
+    [
+      "\\underline{",
+      "}"
+    ],
+    [
+      "\\overbrace{",
+      "}"
+    ],
+    [
+      "\\underbrace{",
+      "}"
+    ],
+    [
+      "\\acute{",
+      "}"
+    ],
+    [
+      "\\grave{",
+      "}"
+    ],
+    [
+      "\\hat{",
+      "}"
+    ],
+    [
+      "\\tilde{",
+      "}"
+    ],
+    [
+      "\\ddot{",
+      "}"
+    ],
+    [
+      "\\bar{",
+      "}"
+    ],
+    [
+      "\\mathbb{",
+      "}"
+    ],
+    [
+      "\\mathrm{",
+      "}"
+    ],
+    [
+      "\\mathcal{",
+      "}"
+    ],
+    [
+      "\\mathfrak{",
+      "}"
+    ],
+    [
+      "\\mathscr{",
+      "}"
+    ],
+    [
+      "\\left( ",
+      " \\right)"
+    ],
+    [
+      "\\left\\lfloor ",
+      " \\right\\rfloor"
+    ],
+    [
+      "\\left\\{ ",
+      " \\right\\}"
+    ],
+    [
+      "\\left\\lceil ",
+      " \\right\\rceil"
+    ],
+    [
+      "\\left| ",
+      " \\right|"
+    ],
+    [
+      "\\left[ ",
+      " \\right]"
+    ],
+    [
+      "\\left\\| ",
+      " \\right\\|"
+    ],
+    [
+      "\\left\\langle ",
+      " \\right\\rangle"
+    ],
+    [
+      "\\displaystyle ",
+      ""
+    ],
+    [
+      "\\text{",
+      "}"
+    ],
+    [
+      "\\textbf{",
+      "}"
+    ],
+    [
+      "\\mathrm{C}_{",
+      "}^{}"
+    ],
+    [
+      "\\binom{",
+      "}{}"
+    ],
+    [
+      "\\overset{}{",
+      "}"
+    ],
+    [
+      "\\underset{}{",
+      "}"
+    ]
+  ],
+  "menus": [
+    [
+      [
+        "",
+        "Functions"
+      ],
+      [
+        "\\ln",
+        "ln"
+      ],
+      [
+        "\\log",
+        "log"
+      ],
+      [
+        "\\exp",
+        "exp"
+      ],
+      [
+        "\\lg",
+        "lg"
+      ],
+      [
+        "\\sin",
+        "sin"
+      ],
+      [
+        "\\cos",
+        "cos"
+      ],
+      [
+        "\\tan",
+        "tan"
+      ],
+      [
+        "\\csc",
+        "csc"
+      ],
+      [
+        "\\sec",
+        "sec"
+      ],
+      [
+        "\\cot",
+        "cot"
+      ],
+      [
+        "\\sinh",
+        "sinh"
+      ],
+      [
+        "\\cosh",
+        "cosh"
+      ],
+      [
+        "\\tanh",
+        "tanh"
+      ],
+      [
+        "\\coth",
+        "coth"
+      ],
+      [
+        "\\arcsin",
+        "arcsin"
+      ],
+      [
+        "\\arccos",
+        "arccos"
+      ],
+      [
+        "\\arctan",
+        "arctan"
+      ],
+      [
+        "\\textrm{arccsc}",
+        "arccsc"
+      ],
+      [
+        "\\textrm{arcsec}",
+        "arcsec"
+      ],
+      [
+        "\\textrm{arccot}",
+        "arccot"
+      ],
+      [
+        "\\textrm{argsinh}",
+        "argsinh"
+      ],
+      [
+        "\\textrm{argcosh}",
+        "argcosh"
+      ],
+      [
+        "\\textrm{argtanh}",
+        "argtanh"
+      ]
+    ],
+    [
+      [
+        "",
+        "Functions 2"
+      ],
+      [
+        "\\lim",
+        "limit"
+      ],
+      [
+        "\\liminf",
+        "lim inf"
+      ],
+      [
+        "\\limsup",
+        "lim sup"
+      ],
+      [
+        "\\max",
+        "max"
+      ],
+      [
+        "\\min",
+        "min"
+      ],
+      [
+        "\\arg",
+        "arg"
+      ],
+      [
+        "\\det",
+        "det"
+      ],
+      [
+        "\\dim",
+        "dim"
+      ],
+      [
+        "\\gcd",
+        "gcd"
+      ],
+      [
+        "\\hom",
+        "hom"
+      ],
+      [
+        "\\ker",
+        "ker"
+      ],
+      [
+        "\\Pr",
+        "Pr"
+      ],
+      [
+        "\\inf",
+        "inf"
+      ],
+      [
+        "\\sup",
+        "sup"
+      ]
+    ],
+    [
+      [
+        "",
+        "Color"
+      ],
+      [
+        "\\color{Red} ",
+        "Red"
+      ],
+      [
+        "\\color{Green} ",
+        "Green"
+      ],
+      [
+        "\\color{Blue} ",
+        "Blue"
+      ],
+      [
+        "\\color{Yellow} ",
+        "Yellow"
+      ],
+      [
+        "\\color{Cyan} ",
+        "Cyan"
+      ],
+      [
+        "\\color{Magenta} ",
+        "Magenta"
+      ],
+      [
+        "\\color{Teal} ",
+        "Teal"
+      ],
+      [
+        "\\color{Purple} ",
+        "Purple"
+      ],
+      [
+        "\\color{DarkBlue} ",
+        "DarkBlue"
+      ],
+      [
+        "\\color{DarkRed} ",
+        "DarkRed"
+      ],
+      [
+        "\\color{Orange} ",
+        "Orange"
+      ],
+      [
+        "\\color{DarkOrange} ",
+        "DarkOrange\n\t\t\t\t\t\t"
+      ],
+      [
+        "\\color{Pink} ",
+        "Pink"
+      ],
+      [
+        "\\color{DarkGreen} ",
+        "DarkGreen"
+      ],
+      [
+        "\\color{Orchid} ",
+        "Orchid"
+      ]
+    ],
+    [
+      [
+        "",
+        "Size"
+      ],
+      [
+        "\\Huge ",
+        "Huge"
+      ],
+      [
+        "\\huge ",
+        "huge"
+      ],
+      [
+        "\\Large ",
+        "Large"
+      ],
+      [
+        "\\large ",
+        "large"
+      ],
+      [
+        "\\normalsize ",
+        "normalsize"
+      ],
+      [
+        "\\small ",
+        "small"
+      ],
+      [
+        "\\tiny ",
+        "tiny"
+      ]
+    ]
+  ],
+  "examples": [
+    "\\bbox[yellow]{x^{2}+1}",
+    "\\bbox[red]{\\textcolor{white}{x^{2}+1}}",
+    "\\bbox[orange, 8px]{x^{2}+1}",
+    "\\boxed{\\log(x) + \\sqrt{1+x^2}}",
+    "\\framebox{Example of text}",
+    "\\framebox[180px]{Example of text}",
+    "\\colorbox{Apricot}{Example of text}",
+    "\\eval{x}_0^\\infty",
+    "\\eval(x|_0^\\infty",
+    "\\order{x^2}",
+    "\\comm{A}{B}",
+    "\\acomm{A}{B}",
+    "\\grad{\\Psi}",
+    "\\div{\\vb{a}}",
+    "\\curl{\\vb{a}}",
+    "\\laplacian{\\Psi}",
+    "\\laplacian(\\Psi+A)",
+    "\\real",
+    "\\imaginary",
+    "\\dv{f}{x}",
+    "\\dv[n]{f}{x}",
+    "\\dv{x}(\\frac{x}{x^{2} + 1})",
+    "\\pdv{f}{x}",
+    "\\pdv[n]{f}{x}",
+    "\\pdv{x}(\\frac{x}{x^{2} + 1})",
+    "\\bra{\\phi}\\ket{\\psi}",
+    "\\braket{a}{b}",
+    "\\mqty(a & b \\\\ c & d)",
+    "\\mdet{a & b \\\\ c & d}",
+    "\\mqty(\\dmat{1,2,3})",
+    "\\ce{H+}",
+    "\\ce{CrO4^2-}",
+    "\\ce{2 H2O}",
+    "\\ce{^{227}_{90}Th+}",
+    "\\ce{A -> B}",
+    "\\ce{A <=> B}",
+    "\\ce{A ->[H2O] B}",
+    "\\ce{C6H5-CHO}",
+    "\\ce{Fe^{II}Fe^{III}2O4}",
+    "\\pu{123 kJ}",
+    "\\pu{123 mm2}",
+    "\\pu{123 kJ//mol}",
+    "\\pu{123 kJ*mol-1}",
+    "\\pu{1.2e3 kJ}",
+    "\\ce{A v B (v) -> B ^ B (^)}",
+    "\\ce{SO4^2- + Ba^2+ -> BaSO4 v}",
+    "\\pu{1.2e3 kJ\\ce{CO2 + C -> 2 CO}}",
+    "\\ce{x Na(NH4)HPO4 ->[\\Delta] (NaPO3)_x + x NH3 ^ + x H2O}",
+    "\\ce{$K = \\frac{[\\ce{Hg^2+}][\\ce{Hg}]}{[\\ce{Hg2^2+}]}$}",
+    "\\ce{CH4 + 2 $\\left( \\ce{O2 + 79/21 N2} \\right)$}",
+    "\\ce{Zn^2+ <=>[+ 2OH-][+ 2H+] $\\underset{\\text{amphoteres Hydroxid}}{\\ce{Zn(OH)2 v}}$ <=>[+ 2OH-][+ 2H+] $\\underset{\\text{Hydroxozikat}}{\\ce{[Zn(OH)4]^2-}}$}",
+    "\\# \\$ \\% \\& \\_ \\{ \\}",
+    "h \\! h h \\, h \\> h \\; h \\ h \\quad h \\qquad h",
+    "( \\big( \\Big( \\bigg( \\Bigg(",
+    "\\tfrac{1}{2} + \\frac{1}{3} + \\frac{1+\\frac{1}{4}}{5} + \\frac{1+\\dfrac{1}{6}}{7}"
+  ],
+  "colors": [
+    [
+      "black",
+      "#000000"
+    ],
+    [
+      "blue",
+      "#0000FF"
+    ],
+    [
+      "brown",
+      "#A52A2A"
+    ],
+    [
+      "cyan",
+      "#00FFFF"
+    ],
+    [
+      "darkgray",
+      "#A9A9A9"
+    ],
+    [
+      "gray",
+      "#808080"
+    ],
+    [
+      "green",
+      "#008000"
+    ],
+    [
+      "lightgray",
+      "#D3D3D3"
+    ],
+    [
+      "lime",
+      "#00FF00"
+    ],
+    [
+      "magenta",
+      "#FF00FF"
+    ],
+    [
+      "olive",
+      "#808000"
+    ],
+    [
+      "orange",
+      "#FFA500"
+    ],
+    [
+      "pink",
+      "#FFC0CB"
+    ],
+    [
+      "purple",
+      "#800080"
+    ],
+    [
+      "red",
+      "#FF0000"
+    ],
+    [
+      "teal",
+      "#008080"
+    ],
+    [
+      "violet",
+      "#EE82EE"
+    ],
+    [
+      "white",
+      "#FFFFFF"
+    ],
+    [
+      "yellow",
+      "#FFFF00"
+    ],
+    [
+      "Apricot",
+      "#FBB982"
+    ],
+    [
+      "Aquamarine",
+      "#00B5BE"
+    ],
+    [
+      "Bittersweet",
+      "#C04F17"
+    ],
+    [
+      "Black",
+      "#221E1F"
+    ],
+    [
+      "Blue",
+      "#2D2F92"
+    ],
+    [
+      "BlueGreen",
+      "#00B3B8"
+    ],
+    [
+      "BlueViolet",
+      "#473992"
+    ],
+    [
+      "BrickRed",
+      "#B6321C"
+    ],
+    [
+      "Brown",
+      "#792500"
+    ],
+    [
+      "BurntOrange",
+      "#F7921D"
+    ],
+    [
+      "CadetBlue",
+      "#74729A"
+    ],
+    [
+      "CarnationPink",
+      "#F282B4"
+    ],
+    [
+      "Cerulean",
+      "#00A2E3"
+    ],
+    [
+      "CornflowerBlue",
+      "#41B0E4"
+    ],
+    [
+      "Cyan",
+      "#00AEEF"
+    ],
+    [
+      "Dandelion",
+      "#FDBC42"
+    ],
+    [
+      "DarkOrchid",
+      "#A4538A"
+    ],
+    [
+      "Emerald",
+      "#00A99D"
+    ],
+    [
+      "ForestGreen",
+      "#009B55"
+    ],
+    [
+      "Fuchsia",
+      "#8C368C"
+    ],
+    [
+      "Goldenrod",
+      "#FFDF42"
+    ],
+    [
+      "Gray",
+      "#949698"
+    ],
+    [
+      "Green",
+      "#00A64F"
+    ],
+    [
+      "GreenYellow",
+      "#DFE674"
+    ],
+    [
+      "JungleGreen",
+      "#00A99A"
+    ],
+    [
+      "Lavender",
+      "#F49EC4"
+    ],
+    [
+      "LimeGreen",
+      "#8DC73E"
+    ],
+    [
+      "Magenta",
+      "#EC008C"
+    ],
+    [
+      "Mahogany",
+      "#A9341F"
+    ],
+    [
+      "Maroon",
+      "#AF3235"
+    ],
+    [
+      "Melon",
+      "#F89E7B"
+    ],
+    [
+      "MidnightBlue",
+      "#006795"
+    ],
+    [
+      "Mulberry",
+      "#A93C93"
+    ],
+    [
+      "NavyBlue",
+      "#006EB8"
+    ],
+    [
+      "OliveGreen",
+      "#3C8031"
+    ],
+    [
+      "Orange",
+      "#F58137"
+    ],
+    [
+      "OrangeRed",
+      "#ED135A"
+    ],
+    [
+      "Orchid",
+      "#AF72B0"
+    ],
+    [
+      "Peach",
+      "#F7965A"
+    ],
+    [
+      "Periwinkle",
+      "#7977B8"
+    ],
+    [
+      "PineGreen",
+      "#008B72"
+    ],
+    [
+      "Plum",
+      "#92268F"
+    ],
+    [
+      "ProcessBlue",
+      "#00B0F0"
+    ],
+    [
+      "Purple",
+      "#99479B"
+    ],
+    [
+      "RawSienna",
+      "#974006"
+    ],
+    [
+      "Red",
+      "#ED1B23"
+    ],
+    [
+      "RedOrange",
+      "#F26035"
+    ],
+    [
+      "RedViolet",
+      "#A1246B"
+    ],
+    [
+      "Rhodamine",
+      "#EF559F"
+    ],
+    [
+      "RoyalBlue",
+      "#613F99"
+    ],
+    [
+      "RubineRed",
+      "#ED017D"
+    ],
+    [
+      "Salmon",
+      "#F69289"
+    ],
+    [
+      "SeaGreen",
+      "#3FBC9D"
+    ],
+    [
+      "Sepia",
+      "#671800"
+    ],
+    [
+      "SkyBlue",
+      "#46C5DD"
+    ],
+    [
+      "SpringGreen",
+      "#C6DC67"
+    ],
+    [
+      "Tan",
+      "#DA9D76"
+    ],
+    [
+      "TealBlue",
+      "#00AEB3"
+    ],
+    [
+      "Thistle",
+      "#D883B7"
+    ],
+    [
+      "Turquoise",
+      "#00B4CE"
+    ],
+    [
+      "Violet",
+      "#58429B"
+    ],
+    [
+      "VioletRed",
+      "#EF58A0"
+    ],
+    [
+      "White",
+      "#FFFFFF"
+    ],
+    [
+      "WildStrawberry",
+      "#EE2967"
+    ],
+    [
+      "Yellow",
+      "#FFF200"
+    ],
+    [
+      "YellowGreen",
+      "#98CC70"
+    ],
+    [
+      "YellowOrange",
+      "#FAA21A"
+    ]
+  ],
+  "gallery": [
+    "\\begin{array}{rcl}\nA & = & B \\\\\n & = & C \\\\\n & = & D\n\\end{array}",
+    "\\sum_{\\substack{\n0 < i < m \\\\\n0 < j < n\\\\\n}} P(i,j)",
+    "\\prod_{\\substack{\np \\leq x \\\\\n\\text{p prime}\n}} \\left( 1 - \\dfrac{1}{p} \\right)",
+    "f:\\begin{array}{rcl}\nI & \\longrightarrow & J  \\\\\nx & \\longrightarrow & f(x)\n\\end{array}",
+    "|x| = \\left\\{ \\begin{array}{cl}\nx & : \\ x \\geq 0 \\\\\n-x & : \\ x < 0\n\\end{array} \\right.",
+    "\\begin{matrix}\nR^n & \\overset{A}{\\longrightarrow} & R^m \\\\\n\\cong &  & \\cong \\\\\nR^n & \\overset{B}{\\longrightarrow} & R^m \\\\\n\\end{matrix}",
+    "\\underbrace{\n\\overbrace{a+b}^6 \\cdot \\overbrace{c+d}^7\n}_\\text{example of text} = 42"
+  ]
+}

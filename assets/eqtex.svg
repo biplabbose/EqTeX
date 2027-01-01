@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 128 128">
+ <title>EqTeX</title>
+ <defs><linearGradient id="bg" x2=".8" y2="1"><stop stop-color="#164761"/><stop offset="1" stop-color="#091c38"/></linearGradient></defs>
+ <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)"/>
+ <path fill="#f5fcff" d="M22 36h56l-2 19h-6l-2-10H48l-4 20h16l4-7h5l-5 24h-5l-1-8H42l-4 22h22l9-13h7l-6 22H12l1-6 10-3 10-51-12-3z"/>
+ <path fill="#53ebcc" d="M82 32q10-13 16 0l3 7 7-12h8l-12 18 4 9q2 4 7-2l2 4q-9 12-16 1l-3-7-8 12h-8l13-19-4-9q-2-4-7 2z"/>
+ <path d="M85 85h24m-24 13h24" fill="none" stroke="#53ebcc" stroke-width="6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,61 @@
+% EqTeX palette support for pdfLaTeX. Place next to the main .tex file.
+\NeedsTeXFormat{LaTeX2e}[2020-10-01]
+\ProvidesPackage{eqtex}[2026/12/27 EqTeX palette support 1.0.0]
+\RequirePackage{xparse,amsmath,amssymb,mathtools,mathrsfs,cancel,esint}
+\RequirePackage{xcolor}
+\@ifundefined{color@Apricot}{\input{dvipsnam.def}}{}
+\RequirePackage{tikz}
+\providecolor{indigo}{RGB}{75,0,130}
+% Uppercase Greek letters with Latin-shaped glyphs and both omicrons.
+\DeclareUnicodeCharacter{0391}{\mathrm{A}}
+\DeclareUnicodeCharacter{0392}{\mathrm{B}}
+\DeclareUnicodeCharacter{0395}{\mathrm{E}}
+\DeclareUnicodeCharacter{0396}{\mathrm{Z}}
+\DeclareUnicodeCharacter{0397}{\mathrm{H}}
+\DeclareUnicodeCharacter{0399}{\mathrm{I}}
+\DeclareUnicodeCharacter{039A}{\mathrm{K}}
+\DeclareUnicodeCharacter{039C}{\mathrm{M}}
+\DeclareUnicodeCharacter{039D}{\mathrm{N}}
+\DeclareUnicodeCharacter{03BF}{o}
+\DeclareUnicodeCharacter{039F}{\mathrm{O}}
+\DeclareUnicodeCharacter{03A1}{\mathrm{P}}
+\DeclareUnicodeCharacter{03A4}{\mathrm{T}}
+\DeclareUnicodeCharacter{03A7}{\mathrm{X}}
+\providecommand{\llbracket}{\mathopen{[\![}}
+\providecommand{\rrbracket}{\mathclose{]\!]}}
+\providecommand{\hateq}{\mathrel{\widehat{=}}}
+\providecommand{\iddots}{\mathinner{\mkern1mu\raise1pt\hbox{.}\mkern2mu\raise4pt\hbox{.}\mkern2mu\raise7pt\hbox{.}\mkern1mu}}
+\providecommand{\oiiint}{\mathop{\mathchoice{\eqtex@volume\displaystyle}{\eqtex@volume\textstyle}{\eqtex@volume\scriptstyle}{\eqtex@volume\scriptscriptstyle}}\nolimits}
+\newcommand{\eqtex@volume}[1]{\tikz[baseline=(I.base)]{\node[inner sep=0pt](I){$#1\iiint$};\draw (I.center) ellipse [x radius=.46em,y radius=.23em];}}
+% Palette forms of the physics commands. Defer to existing definitions.
+\ProvideDocumentCommand{\dv}{o m g}{\IfNoValueTF{#3}{\frac{\mathrm d}{\mathrm d #2}}{\frac{\mathrm d\IfValueT{#1}{^{#1}}#2}{\mathrm d #3\IfValueT{#1}{^{#1}}}}}
+\ProvideDocumentCommand{\pdv}{o m g}{\IfNoValueTF{#3}{\frac{\partial}{\partial #2}}{\frac{\partial\IfValueT{#1}{^{#1}}#2}{\partial #3\IfValueT{#1}{^{#1}}}}}
+\providecommand{\order}[1]{\mathcal O\left(#1\right)}
+\providecommand{\grad}[1]{\nabla #1}
+\providecommand{\curl}[1]{\nabla\times #1}
+\providecommand{\laplacian}[1]{\nabla^2 #1}
+\providecommand{\comm}[2]{\left[#1,#2\right]}
+\providecommand{\acomm}[2]{\left\{#1,#2\right\}}
+\providecommand{\bra}[1]{\left\langle #1\right|}
+\providecommand{\ket}[1]{\left|#1\right\rangle}
+\providecommand{\braket}[2]{\left\langle #1\middle|#2\right\rangle}
+\providecommand{\eval}[1]{\left.#1\right|}
+\@ifundefined{divisionsymbol}{%
+  \let\divisionsymbol\div
+  \renewcommand{\div}{\@ifnextchar\bgroup{\eqtex@divergence}{\divisionsymbol}}
+  \newcommand{\eqtex@divergence}[1]{\nabla\cdot #1}}{}
+% MathJax palette arrows and enclosures.
+\@namedef{eqtex@x2921}{\draw[<->] (0,.8em)--(.8em,0);}
+\@namedef{eqtex@x2922}{\draw[<->] (0,0)--(.8em,.8em);}
+\@namedef{eqtex@x21B5}{\draw[->] (.9em,.7em)--(.9em,.12em)--(0,.12em);}
+\providecommand{\unicode}[2][]{\tikz{\@nameuse{eqtex@#2}}}
+\@namedef{eqtex@verticalstrike}{(B.north)--(B.south)}
+\@namedef{eqtex@horizontalstrike}{(B.west)--(B.east)}
+\@namedef{eqtex@top left}{(B.south west)--(B.north west)--(B.north east)}
+\@namedef{eqtex@top right}{(B.north west)--(B.north east)--(B.south east)}
+\@namedef{eqtex@bottom left}{(B.north west)--(B.south west)--(B.south east)}
+\@namedef{eqtex@bottom right}{(B.south west)--(B.south east)--(B.north east)}
+\providecommand{\enclose}[2]{\tikz[baseline=(B.base)]{\node[inner sep=1pt](B){$\displaystyle #2$};\edef\eqtex@path{\@nameuse{eqtex@#1}}\expandafter\draw\eqtex@path;}}
+\providecommand{\bbox}[2][yellow]{\begingroup\eqtex@bg#1,,\@nil\colorbox{\eqtex@color}{$\displaystyle #2$}\endgroup}
+\def\eqtex@bg#1,#2,#3\@nil{\def\eqtex@color{#1}\if\relax\detokenize{#2}\relax\else\setlength{\fboxsep}{#2}\fi}
+\endinput
